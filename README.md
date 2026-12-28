@@ -12,6 +12,7 @@ Defines the core problem, target audience, and business requirements.
 * [User Personas](./01-product-discovery/user-personas.md)
 * [MVP Scope & Requirements](./01-product-discovery/mvp-scope.md)
 * [Market Validation & Industry Research](./01-product-discovery/market-validation.md): Quantitative hospitality studies, 2025–2026 industry trends, qualitative traveler feedback, and the "Why Not WhatsApp Business?" positioning FAQ.
+* [Why can't I simply use WhatsApp business](./01-product-discovery/why-not-whatsapp-business.md)
 
 ### 2. UI/UX Design (`/02-ui-ux-design`)
 Maps the user journeys for both guests and resort staff.
