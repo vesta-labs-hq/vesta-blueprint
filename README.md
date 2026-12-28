@@ -21,6 +21,7 @@ Maps the user journeys for both guests and resort staff.
 
 ### 3. High-Level Design (HLD) (`/03-architecture-hld`)
 Outlines the distributed system architecture and core domains.
+* [System Architecture Overview](./03-architecture-hld/system-overview.md): Component architecture diagram, core service boundaries, AI-ready Booking API principles, and the 4-stage data scaling roadmap.
 * [System Context & Architecture](./03-architecture-hld/system-context.md)
 * [Domain Model](./03-architecture-hld/domain-model.md)
 * [Architecture Decision Records (ADRs)](./03-architecture-hld/adrs)
